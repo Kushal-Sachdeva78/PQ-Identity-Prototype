@@ -3,7 +3,6 @@ Reproduces the IEEE Access post-quantum-oriented digital-ID paper: issue, prove 
 ```bash
 make provision setup demo
 ```
-<!-- DEMO: record a 5-10 s GIF of `make demo`, save as docs/demo.gif, then replace this line with ![make demo](docs/demo.gif) -->
 
 > Research artifact, not production code: the trusted setup is a deterministic dev beacon, not an MPC ceremony, so don't use its proofs for anything security-relevant. A redesign is in [PQ-Identity-Prototype-v4](https://github.com/Kushal-Sachdeva78/PQ-Identity-Prototype-v4).
 
