@@ -22,7 +22,7 @@ the paper's evaluation (byte-for-byte in release v1.0).
 > discrepancies B1–B3 (REPRODUCE.md zkey hash, `verify-pins` script,
 > `vc-schema.json` comment) are fixed. See [`MISSING_ARTIFACTS.md`](MISSING_ARTIFACTS.md).
 >
-> **CI is green.** GitHub Actions (`.github/workflows/ci.yml`) runs on every push
+> **Continuous integration.** GitHub Actions (`.github/workflows/ci.yml`) runs on every push
 > to `main`. On a clean `ubuntu-24.04` runner it builds the native toolchain
 > (liboqs/GMP/rapidsnark/venv), runs `npm ci` and `npm run setup` (**ptau + zkey
 > pins verified**), and passes lint + typecheck, the cross-platform **circuit +
@@ -30,16 +30,16 @@ the paper's evaluation (byte-for-byte in release v1.0).
 > **revoked-credential negative test**. The Linux `test` job is scoped to those
 > platform-agnostic suites because the `protocol`/`kyber`/`ledger_verifier`/
 > `bench_env` suites and the timed benches exercise the Windows+WSL2 host (PQC
-> bridge via `wsl.exe`; §B guard via `powershell`) and are validated there. The
-> green run is itself a fresh-checkout clean-environment validation of the
-> published commit.
+> bridge via `wsl.exe`; §B guard via `powershell`) and are validated there. Each
+> run is also a fresh-checkout, clean-environment validation of the published
+> commit.
 
 ---
 
 ## 1. Method of validation
 
-This release is a copy of the source prototype with documentation added; the
-prototype itself was not changed. It was validated as follows:
+Release v1.0 is a copy of the source prototype with documentation added. It was
+validated as follows:
 
 | Check | Method | Result |
 |---|---|---|
@@ -48,20 +48,20 @@ prototype itself was not changed. It was validated as follows:
 | Inclusions present | existence check of circuit build, zkey, vkey, verifier, pins, results, sample, fixtures, lockfile | all present |
 | Exclusions correct | existence check of `node_modules`, `.git`, binaries, research r1cs | all absent |
 | Pinned artifact integrity | SHA-256 of committed zkey/vkey/ptau vs. `setup/pins.json` | zkey `63529c2b…` ✓, vkey `79d31eb1…` ✓, ptau `3ef2ecc5…` ✓ |
-| No broken/absolute paths in code | repo-wide search for `C:\…` and `/pqid-prototype/` path segments | only in `circuits/build/circuit_info.json` `circomStdout` (build-log provenance, not a code path) |
+| No broken/absolute paths in code | repo-wide search for `C:\…` and `/pqid-prototype/` path segments | none in code |
 | Workspace module resolution | export maps vs. imports for all `@pqid/*` packages | consistent (`@pqid/common/*`, `@pqid/pqc`, `@pqid/wallet/*`, `@pqid/ledger/*`, `@pqid/harness/e2e-core`, etc.) |
 | Relocation safety | `REPO_ROOT` derivation in `packages/common/src/paths.ts` | computed from `import.meta.url` (`../../..`); independent of the repo folder name |
 
-> **What was run.** `npm ci` (clean lockfile install), `tsc -p
+> **Run for this report.** `npm ci` (clean lockfile install), `tsc -p
 > tsconfig.json --noEmit` (typecheck — exit 0), `eslint` on the edited generator
 > (exit 0), and `harness/generate_results.ts` (regenerated `RESULTS.md` +
 > `MANUSCRIPT_RECONCILIATION.md`, 0 divergences). This confirms the public copy
 > installs, typechecks, lints, and runs its reporting pipeline in a from-scratch
 > dependency install.
 >
-> **What was not run, and why.** The native-dependent test suites
+> **Not run for this report.** The native-dependent test suites
 > (`protocol`, `kyber`, `ledger_verifier`, interop) and the timed benchmark
-> campaign were not run for this report: they require the native Linux toolchain
+> campaign require the native Linux toolchain
 > (liboqs 0.15.0, rapidsnark v0.0.8, GMP 6.3.0), Foundry's `anvil`, and
 > PostgreSQL, plus — for the timed campaign — a quiesced machine for ~1 hour
 > under the guard-protected §B discipline. Re-running them is the reviewer's
@@ -129,7 +129,7 @@ No risk in this table blocks reproduction of a measured claim.
 - [x] Committed, pinned artifacts (circuit build, zkey, vkey, verifier, ptau) verify against `setup/pins.json`.
 - [x] Measured results committed (`results/*.json`) + a `results/sample/` snapshot.
 - [x] No broken or host-absolute paths in code; relocation-safe.
-- [x] Professional docs: `README.md`, `ARCHITECTURE.md`, `REPRODUCE.md`, `RESULTS.md`, `MANUSCRIPT_RECONCILIATION.md`, plus `docs/` guides (setup/reproducibility/benchmarks/testing) and reports (traceability/validation/missing-artifacts).
+- [x] Documentation: `README.md`, `ARCHITECTURE.md`, `REPRODUCE.md`, `RESULTS.md`, `MANUSCRIPT_RECONCILIATION.md`, plus `docs/` guides (setup/reproducibility/benchmarks/testing) and reports (traceability/validation/missing-artifacts).
 - [x] `CITATION.cff`, `LICENSE` (MIT), `CONTRIBUTING.md`, `tools/README.md`.
 - [x] `.gitignore` / `.gitattributes` tailored for the archival release.
 - [x] CI workflow present (`.github/workflows/ci.yml`) as the clean-host recipe.
@@ -144,7 +144,8 @@ No risk in this table blocks reproduction of a measured claim.
 > all of `circuits/*.circom`, `packages/**`, `setup/*.ts`, `onchain/**`,
 > `cli/**`, `tests/**`, `types/**`, and `harness/**` *except* the reporting
 > generator, and so are the measured `results/*.json`. On `main`, the code logic and every
-> measured value are the same as in v1.0; comments and descriptive notes are not covered.
+> measured value are the same as in v1.0; comments,
+> test titles, message strings and descriptive notes are not covered.
 >
 > The files that differ from the source in v1.0 are **non-functional**:
 > - **Documentation** — a release-tailored `.gitignore`; a `README.md` with an

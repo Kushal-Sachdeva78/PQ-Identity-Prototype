@@ -25,7 +25,7 @@ documentation, comments, notes and repository tooling only.
   summary (2026-07-18).
 - README: linked the badges and added the published IEEE Xplore article link
   (2026-07-22).
-- README: updated the author's affiliation (2026-10-21).
+- README: updated the affiliation (2026-10-21).
 
 ## [1.0] - 2026-06-13
 

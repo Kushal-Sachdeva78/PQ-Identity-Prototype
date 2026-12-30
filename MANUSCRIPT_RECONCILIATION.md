@@ -125,7 +125,7 @@ Linux build would be faster `[A]`" expectation to a measured `[M]` figure
 
 - The two-phase verification split and **Assumption 5** (wallet honesty) are
   implemented and demonstrated faithfully, including the malicious-wallet gap
-  (`results/malicious_probe.json`). No softening of the assumption.
+  (`results/malicious_probe.json`).
 - The revocation negative test passes (`results/negative.json`): a revoked
   credential yields no accepted proof.
 - ML-DSA-44 / ML-KEM-512 sizes match FIPS 203/204 exactly.

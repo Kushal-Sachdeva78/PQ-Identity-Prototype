@@ -89,7 +89,7 @@ See `ARCHITECTURE.md` for the full trust-boundary and public-signal specificatio
 - Every timing run is guard-protected (refuses to run on a contended machine), executed at least 3 times in independent processes, and ships its controls (affinity policy, governor, power source) inside the results JSON, with rapidsnark inputs staged on native ext4.
 - The two Groth16 provers are compared only on byte-identical zkey and witness inputs (SHA-256 equality asserted), on matching cold and amortized bases.
 - The circuit passes a build-blocking circomspect gate (2 findings, both the intentional public-input binding squares, triaged with justification).
-- A malicious-wallet probe (`harness/malicious_wallet_probe.ts`) honestly demonstrates the documented trust boundary: the issuer's Dilithium signature is verified off-circuit by design (in-circuit ML-DSA would cost millions of constraints), so a wallet that skips the check can produce an accepted proof for a forged credential. Mitigations are future work.
+- A malicious-wallet probe (`harness/malicious_wallet_probe.ts`) demonstrates the documented trust boundary: the issuer's Dilithium signature is verified off-circuit by design (in-circuit ML-DSA would cost millions of constraints), so a wallet that skips the check can produce an accepted proof for a forged credential. Mitigations are future work.
 
 ## Repository layout
 
@@ -121,7 +121,7 @@ Every quantitative output is labeled, matching the paper: `[M]` measured, `[S]` 
 - `RESULTS.md`: every measured value mapped to its paper table cell, with a divergences section.
 - `ARCHITECTURE.md`: subsystems, data flow, trust boundary, five public signals, Assumption 5.
 - `REPRODUCE.md`: exact commands and Docker paths to regenerate every number; ptau/zkey pin verification.
-- `MANUSCRIPT_RECONCILIATION.md`: the precise manuscript edits the prototype implies.
+- `MANUSCRIPT_RECONCILIATION.md`: how the manuscript and the prototype were reconciled, item by item.
 
 Task-focused guides live under [`docs/`](docs/): [`SETUP.md`](docs/SETUP.md), [`REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md), [`BENCHMARKS.md`](docs/BENCHMARKS.md), [`TESTING.md`](docs/TESTING.md), [`TRACEABILITY.md`](docs/TRACEABILITY.md), [`VALIDATION_REPORT.md`](docs/VALIDATION_REPORT.md), and [`MISSING_ARTIFACTS.md`](docs/MISSING_ARTIFACTS.md). See [`CITATION.cff`](CITATION.cff) for how to cite.
 
