@@ -194,7 +194,7 @@ like-for-like comparison.
 
 ---
 
-## Toolchain notes (forced substitutions, recorded per the integrity rules)
+## Toolchain notes (forced substitutions)
 
 1. **GCC 15 + GMP 6.3.0** — GMP 6.3.0's configure tests fail under GCC 15's default C23 dialect
    ("long long reliability test"); we pass `CFLAGS="-O2 -fomit-frame-pointer -std=gnu17"`. No

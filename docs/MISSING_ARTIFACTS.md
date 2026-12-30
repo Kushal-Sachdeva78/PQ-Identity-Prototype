@@ -7,8 +7,8 @@ Circom, Solidity) and the measured `results/*.json` remain **unaltered and
 byte-identical** to the original prototype. The documentation-only discrepancies
 B1–B3 have since been **fixed** in this public repo, and the manuscript
 reconciliation has been **brought current to the submitted revision (V6.6)** —
-see Section C. Items that remain are author-side (manuscript edits) and are
-surfaced for the author rather than changed here.
+see Section C. What remains is one manuscript edit and two optional figure
+sources.
 
 ---
 
@@ -68,13 +68,12 @@ intentionally left verbatim.
   (the paper and the prototype report the same numbers). The reconciliation prose
   is relabelled "incorporated in V6.6".
 
-**Still author-side (cannot be done from this repo):**
+**Still open:**
 
-- **A3** — replace the `(LINK OVER HERE)` placeholder in §VI of the manuscript
-  with `https://github.com/Kushal-Sachdeva78/pq-identity-prototype`.
+- **A3** — the `(LINK OVER HERE)` placeholder in §VI of the manuscript should
+  read `https://github.com/Kushal-Sachdeva78/pq-identity-prototype`.
 - **A1, A2** *(optional)* — add the Figure 1 / Figure 2 diagram sources (e.g.
   under a `figures/` directory) so the rendered figures are reproducible, not
   only their executable equivalent.
 
-None of the author-side items are required to reproduce the paper's measured
-results; they are camera-ready polish.
+None of these items is required to reproduce the paper's measured results.
