@@ -5,7 +5,7 @@ All notable changes to this repository are recorded here. The format follows
 
 This is an archival research artifact: the code is meant to stay functionally
 identical to what produced the paper's evaluation, so changes after v1.0 are
-documentation and repository tooling only.
+documentation, comments, notes and repository tooling only.
 
 ## [Unreleased]
 

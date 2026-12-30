@@ -40,7 +40,7 @@
     "powerSource": "battery (BatteryStatus=1) — WARNING: may throttle",
     "fsBasis": "rapidsnark inputs on WSL-native ext4 (~/pqid-native/bench), SHA-256-verified after copy; snarkJS on the Windows host (paper basis)",
     "invocations": 3,
-    "ambientLoadNote": "host is an interactive laptop: desktop apps (assistant UI, browser, vendor services) contribute a fluctuating ~10-20% ambient load that cannot be fully quiesced; build/prover tooling is process-checked to zero, and inter-run CV is the stability arbiter (§B5)",
+    "ambientLoadNote": "host is an interactive laptop: desktop apps (desktop UI, browser, vendor services) contribute a fluctuating ~10-20% ambient load that cannot be fully quiesced; build/prover tooling is process-checked to zero, and inter-run CV is the stability arbiter (§B5)",
     "host": {
       "cpuModel": "13th Gen Intel(R) Core(TM) i7-1355U",
       "logicalCores": 12,

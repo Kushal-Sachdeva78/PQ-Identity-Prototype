@@ -1,10 +1,10 @@
 # Missing Artifacts & Documentation Discrepancies
 
-An honest accounting of (A) artifacts the manuscript references that are **not
+This page lists (A) artifacts the manuscript references that are **not
 present** in the prototype repository, and (B) **documentation discrepancies**
 found during the release review. The functional source code (TypeScript, Python,
-Circom, Solidity) and the measured `results/*.json` remain **unaltered and
-byte-identical** to the original prototype. The documentation-only discrepancies
+Circom, Solidity) and the measured values in `results/*.json` are **the same as in
+the original prototype**. The documentation-only discrepancies
 B1–B3 have since been **fixed** in this public repo, and the manuscript
 reconciliation has been **brought current to the submitted revision (V6.6)** —
 see Section C. What remains is one manuscript edit and two optional figure
@@ -45,9 +45,9 @@ intentionally left verbatim.
 
 > The B1–B3 fixes are **documentation-level** and do not affect any executable
 > behaviour, measurement, test result, circuit, contract, or cryptographic
-> operation. The 141 functional source files (TypeScript, Python, Circom,
-> Solidity) remain byte-identical to the original prototype; the only changed
-> files are documentation, the release `.gitignore`, the paper-claim reference
+> operation. In v1.0 the 141 functional source files (TypeScript, Python, Circom,
+> Solidity) are byte-identical to the original prototype; the files that differ
+> are documentation, the release `.gitignore`, the paper-claim reference
 > constants in `harness/generate_results.ts` (versioned to V6.6 — see below),
 > the regenerated `RESULTS.md`/`MANUSCRIPT_RECONCILIATION.md`, the added
 > `verify-pins` script, and the `vc-schema.json` comment.

@@ -23,7 +23,7 @@
     "powerSource": "AC (BatteryStatus=2)",
     "fsBasis": "local Anvil EVM (gas units are execution-deterministic)",
     "invocations": 1,
-    "ambientLoadNote": "host is an interactive laptop: desktop apps (assistant UI, browser, vendor services) contribute a fluctuating ~10-20% ambient load that cannot be fully quiesced; build/prover tooling is process-checked to zero, and inter-run CV is the stability arbiter (§B5)",
+    "ambientLoadNote": "host is an interactive laptop: desktop apps (desktop UI, browser, vendor services) contribute a fluctuating ~10-20% ambient load that cannot be fully quiesced; build/prover tooling is process-checked to zero, and inter-run CV is the stability arbiter (§B5)",
     "host": {
       "cpuModel": "13th Gen Intel(R) Core(TM) i7-1355U",
       "logicalCores": 12,

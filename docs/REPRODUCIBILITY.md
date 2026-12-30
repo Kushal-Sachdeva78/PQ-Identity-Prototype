@@ -41,7 +41,7 @@ installing each tier and [`BENCHMARKS.md`](BENCHMARKS.md) for the measured campa
 
 The complete mapping of every abstract claim, table, figure, algorithm, and
 appendix number to the exact file(s) that produce or validate it is in
-[`TRACEABILITY.md`](TRACEABILITY.md). The honest accounting of what is *not*
+[`TRACEABILITY.md`](TRACEABILITY.md). The list of what is *not*
 reproducible from this repository (and why) is in
 [`VALIDATION_REPORT.md`](VALIDATION_REPORT.md) and
 [`MISSING_ARTIFACTS.md`](MISSING_ARTIFACTS.md).
