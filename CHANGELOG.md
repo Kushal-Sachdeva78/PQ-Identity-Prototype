@@ -26,8 +26,6 @@ documentation and repository tooling only.
 - README: linked the badges and added the published IEEE Xplore article link
   (2026-07-22).
 - README: updated the author's affiliation (2026-10-21).
-- Wording tidied in `docs/VALIDATION_REPORT.md`, `docs/MISSING_ARTIFACTS.md` and one heading of
-  `REPRODUCE.md`.
 
 ## [1.0] - 2026-06-13
 
